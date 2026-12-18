@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this guide, please cite it as below. Se você usar este guia, cite conforme abaixo."
+type: dataset
+title: "backlink-types-seo-geo: types of backlinks for SEO and Generative Engine Optimization (GEO), by rel attribute and by who is speaking"
+abstract: "Guide and dataset that classify 29 types of backlinks and mentions by rel attribute and by the voice behind the claim (independent, arranged, self-declared or fabricated), with the rule, the role in SEO, the role in GEO and the source of each one. In English, Brazilian Portuguese and Spanish. By Lucas Ferraz."
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/backlink-types-seo-geo"
+url: "https://lucasferraz.com"
+keywords:
+  - backlinks
+  - types-of-backlinks
+  - link-building
+  - nofollow
+  - sponsored
+  - ugc
+  - guest-post
+  - brand-mentions
+  - seo
+  - generative-engine-optimization
