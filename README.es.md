@@ -6,7 +6,7 @@
 
 Guía de los **tipos de backlinks** para SEO y Generative Engine Optimization (GEO). Va más allá de dofollow, nofollow, sponsored y ugc y clasifica 29 tipos, del enlace editorial al guest post pagado, con una pregunta que el atributo no responde. **¿Quién habla, la propia marca o alguien independiente?** Cada tipo trae la regla, el `rel` adecuado, su papel en SEO, su papel en GEO y la fuente.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo licencia MIT. Para citarlo, use **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo licencia MIT. Para citarlo, use **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## Respuesta rápida
 
@@ -559,9 +559,6 @@ Los datos están en [`data/backlinks.json`](data/backlinks.json) y [`data/backli
 ## Más información (en portugués de Brasil)
 
 - [Qué es un backlink](https://lucasferrazseo.com/glossario/backlink/) (glosario de Lucas Ferraz SEO)
-- [Cómo conseguir backlinks](https://lucasferrazseo.com/blog/seo-estrategico/como-conseguir-backlinks/) (blog de Lucas Ferraz SEO)
-- [¿Vale la pena comprar backlinks?](https://lucasferrazseo.com/blog/seo-estrategico/comprar-backlinks/) (blog de Lucas Ferraz SEO)
-- [Factores de posicionamiento de Google](https://lucasferraz.com/blog/fatores-de-ranqueamento-do-google/) (lucasferraz.com)
 
 ## Repositorios relacionados
 
